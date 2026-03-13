@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Aditya Bhushan Award Eligibility</title>
+
+<style>
+body{
+font-family: Arial;
+background:#eef2f7;
+text-align:center;
+}
+
+.container{
+background:white;
+width:420px;
+margin:100px auto;
+padding:30px;
+border-radius:10px;
+box-shadow:0 0 12px gray;
+}
+
+input{
+padding:10px;
+margin:10px;
+width:85%;
+font-size:16px;
+}
+
+button{
+padding:10px 20px;
+font-size:16px;
+background:#27ae60;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+#result{
+margin-top:20px;
+font-size:18px;
+font-weight:bold;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>🏆 Aditya Bhushan Award Checker</h2>
+<p>Enter your marks to check eligibility</p>
+
+<input type="number" id="ssc" placeholder="SSC Marks (out of 600)">
+<input type="number" id="diploma" placeholder="Diploma Marks (out of 1000)">
+
+<br>
+
+<button onclick="checkEligibility()">Check Eligibility</button>
+
+<p id="result"></p>
+
+</div>
+
+<script>
+
+function checkEligibility(){
+
+let ssc = document.getElementById("ssc").value;
+let diploma = document.getElementById("diploma").value;
+
+if(ssc >= 599 && diploma >= 999){
+document.getElementById("result").innerHTML =
+"🎉 Congratulations! You are eligible for the <b>Aditya Bhushan Award</b>!<br><br>🚀 You are also selected to the <b>Aditya International Space Center</b> with a salary of <b>₹200000 per day</b>!";
+}
+else{
+document.getElementById("result").innerHTML =
+"❌ Sorry! You are NOT eligible for the Aditya Bhushan Award.";
+}
+
+}
+
+</script>
+
+</body>
+</html>
